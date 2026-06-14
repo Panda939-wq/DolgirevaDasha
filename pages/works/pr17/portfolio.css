@@ -1,0 +1,423 @@
+body{
+    background: #faf8f8;
+}
+
+.sec{
+    box-shadow: 10px rgb(197, 190, 212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+.sec2{
+    box-shadow: 10px rgb(197, 190, 212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.art{
+    display: inline-block;
+    margin-top: 80px;
+    background: rgb(255, 255, 255);
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    text-align: center;
+    width: 90%;
+
+    div{
+        vertical-align: middle;
+    }
+
+
+}
+
+.art1_2{
+    display: inline-block;
+    margin-top: 50px;
+    margin-bottom: 80px;
+    background: #1a1a1a;
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    text-align: center;
+    width: 90%;
+
+    div{
+        vertical-align: middle;
+    }
+
+
+}
+
+.art3{
+    display: inline-block;
+    margin-top: 50px;
+    
+    background: rgb(255, 255, 255);
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    text-align: center;
+    width: 90%;
+
+    *{
+        margin: 0%;
+        padding: 0%;
+    }
+}
+
+.shapka1{
+    display: inline-block;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 18px;
+    justify-content: space-between;
+    
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+
+    border-radius: 10px;
+
+    margin-bottom: 5px;
+
+    
+    
+}
+
+.shapka1:hover{
+    background: #ffd166;
+}
+
+.shapka12{
+    display: inline-block;
+
+    font-size: 15px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+
+    
+    
+}
+
+.shapka13{
+    display: inline-block;
+ 
+    font-size: 45px;
+    justify-content: space-between;
+    
+    font-family: Playfair Display;
+    color: rgb(36, 35, 35);
+    
+    margin-left: 10px;
+    margin-right: 10px;
+    
+
+
+}
+
+.zag{
+    font-family: Playfair Display ;
+    font-size: 60px;
+   
+}
+
+.zag2{
+    font-family: Playfair Display ;
+    font-size: 40px;
+    color: white;
+   
+}
+
+
+
+
+.slider-container{
+    
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    cursor: pointer;
+    user-select: none;
+    scrollbar-width: thin;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+   
+
+    
+
+    margin-right: 60px;
+    margin-left: 60px;
+    margin-top: 50px;
+    margin-bottom: 60px;
+}
+
+
+
+
+
+
+.slider-container::-webkit-scrollbar{
+    display: none;
+}
+
+
+.zagCARD{
+    font-size: 40px;
+    font-family: Playfair Display ;
+    margin: 10px;
+}
+
+.txtCARD{
+    font-size: 18px;
+    text-align: justify;
+    margin-left: 60px;
+    margin-right: 60px;
+    line-height: 30px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    margin-bottom: 24px;
+}
+
+
+
+
+
+img{
+    border-radius: 10px;
+}
+
+.imgcard{
+    width: 90%;
+    margin: auto;
+
+   margin-top: 24px;
+}
+
+
+
+
+.card-item {
+    flex: 0 0 auto;
+    width: 750px;  /* фиксированная ширина */
+    scroll-snap-align: start;  /* привязка к левому краю */
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Миниатюры-навигация */
+.thumb-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.thumb-item {
+    text-decoration: none;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.thumb-item:hover {
+    transform: translateY(-5px);
+}
+
+.thumb-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 3px solid transparent;
+    transition: all 0.2s;
+}
+
+.thumb-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.thumb-item span {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+/* Активная миниатюра при :target */
+.thumb-item.active .thumb-img,
+.thumb-item:target .thumb-img {
+    border-color: #00a896;
+    box-shadow: 0 0 0 3px rgba(0,168,150,0.2);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Шапка */
+.header {
+                        
+    background: #ffffff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+/* Кнопка бургер */
+.burger {
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    display: none;
+}
+
+/* Меню */
+.menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+/* Скрытый чекбокс */
+#menu-check {
+    display: none;
+}
+
+/* Мобильная версия */
+@media (max-width: 767px) {
+    .burger {
+        display: block;
+    }
+
+    .menu {
+        position: fixed;
+        top: 60px;
+        left: -100%;
+        width: 100%;
+        background: #ffffff;
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 0;
+        gap: 20px;
+        transition: 0.3s;
+    }
+
+    /* При открытом чекбоксе показываем меню */
+    #menu-check:checked ~ .menu {
+        left: 0;
+    }
+
+    .header {
+    
+    background: #ffffff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    margin-right: 40px;
+
+}
+.menu2{
+    display: none;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.cards-grid{
+    
+    grid-template-columns: repeat(1, 1fr);
+   
+}
+
+@media (min-width: 768px) and (max-width: 1399px)
+{
+.cards-grid{
+    
+    grid-template-columns: repeat(2, 1fr);
+
+}
+.menu{
+    display: none;
+}
+}
+
+@media (min-width: 1400px)
+{
+.cards-grid{
+    
+    grid-template-columns: repeat(3, 1fr);
+}
+.menu{
+    display: none;
+}
+}

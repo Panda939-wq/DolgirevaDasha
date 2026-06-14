@@ -1,0 +1,79 @@
+/* Базовые стили для всех экранов */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f0f2f5;
+}
+
+.form-container {
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+}
+
+input,
+textarea,
+button{
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+.pr{
+
+    float: inline-end;
+    text-align: right;
+    div{
+        display: flex;
+        align-items: center;
+
+    }
+
+input{
+    float: right;
+    height: 30px;
+    margin-top: 10px;
+}
+
+    label{
+        white-space: nowrap;
+    }
+}
+
+
+
+textarea{
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.soob{
+    margin-top: 130px;
+    textarea{
+        margin-top: 10px;
+    }
+}
+
+.pr label{
+    line-height: 10px;
+}
+
+button {
+    width: 100%;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #218838;
+}

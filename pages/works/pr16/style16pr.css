@@ -1,0 +1,285 @@
+*{
+    margin: 0;
+    padding: o;
+}
+
+
+.sec{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+
+}
+
+.sec2{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+
+}
+
+.sec4{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background: #353819;
+    border: 2px solid #353819;
+
+    display: flex;
+    flex-wrap: wrap;
+    
+    margin: 0;
+
+    justify-content: center;
+
+    height: 165px;
+
+    gap: 10px;
+}
+
+
+.art{
+    margin: 0;
+    padding: 0;
+
+    background: white;
+
+
+    width: 100%;
+ 
+
+    
+
+
+}
+
+.art2{
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+    background: white;
+
+    justify-content: space-between;
+    width: 100%;
+    height: 20px;
+}
+
+.art3{
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+
+    justify-content: space-between;
+    width: 110px;
+    height: 140px;
+
+    border-radius: 10%;
+
+    background-image: url('../../../img/pr16/программирование.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 1px solid black;
+
+    margin-top: 10px;
+}
+
+.art3_2{
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+
+    justify-content: space-between;
+    width: 110px;
+    height: 140px;
+
+    border-radius: 10%;
+
+    background-image: url('../../../img/pr16/маркейтинг.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 1px solid black;
+
+    margin-top: 10px;
+}
+
+.art3_3{
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+
+    justify-content: space-between;
+    width: 110px;
+    height: 140px;
+
+    border-radius: 10%;
+
+    background-image: url('../../../img/pr16/управление.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 1px solid black;
+
+    margin-top: 10px;
+}
+
+.art3_4{
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+
+    justify-content: space-between;
+    width: 110px;
+    height: 140px;
+
+    border-radius: 10%;
+
+    background-image: url('../../../img/pr16/иняз.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 1px solid black;
+
+    margin-top: 10px;
+}
+
+.art3_5{
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+
+    justify-content: space-between;
+    width: 230px;
+    height: 140px;
+
+    border-radius: 10%;
+
+    background-image: url('../../../img/pr16/огэегэ.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 1px solid black;
+
+    margin-top: 10px;
+}
+
+
+.shapka1{
+    display: inline-block;
+    margin-left: 20px;
+    font-size: 12px;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+    margin-top: 10px;
+    margin-bottom: 4px;
+    text-align: center;
+
+    p{
+        margin-bottom: 10px;
+    }
+
+
+
+    
+}
+
+.shapka1_1{
+    display: inline-block;
+    margin-left: 10px;
+    margin-top: 10px;
+   
+
+
+}
+
+.shapka2{
+
+    font-size: 10px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+    margin: 0;
+    padding: 0;
+    margin-bottom: 15px;
+    margin-top: 5px;
+    
+}
+
+.img{
+    margin: 0;
+    padding: 0;
+
+}
+
+.cursi{
+ 
+    background: white;
+    border-right: 10%;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.curs{
+    margin: 5px;
+    font-size: 13px;
+    margin-bottom: 5px;
+    margin-left: 10px;
+    
+}
+
+.div2{
+  background: #353819;
+  width: 360px;
+  height: 510px;
+
+  p{
+    color: white;
+    font-size: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+   
+  }
+}
+
+.divi2{
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+footer{
+    background: #353819;
+    width: 400px;
+    height: 180px;
+}
+
+.artf{
+    margin: 0;
+    padding: 0;
+
+    
+
+
+    width: 100%;
+ 
+
+    
+
+
+}
+
+p{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;s
+}

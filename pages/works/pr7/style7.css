@@ -1,0 +1,101 @@
+.gorvir{
+    text-align: right;
+}
+
+.otst{
+    text-indent: 10px;
+}
+
+.vis{
+    line-height: 40px;
+}
+
+.vervir{
+    vertical-align: baseline;
+}
+
+.rastslov{
+    word-spacing: 10px;
+}
+
+.rastbukv{
+    letter-spacing: 10px;
+}
+
+.probel{
+    white-space: normal;
+}
+
+.tabu{
+    tab-size: 20;
+}
+
+.transfotmtxt{
+    text-transform: uppercase;
+}
+
+.naprtxt{
+    direction: rtl;
+}
+
+#naprnapslov{
+    direction: rtl;
+    unicode-bidi: embed;
+}
+
+#decortxt{
+    text-decoration: underline;
+}
+
+#formatpervbuk:first-letter{
+    font-size: 1.2em;
+    padding: 5px 10px;
+    margin-right: 5px; 
+    background: #EE9966;
+    color: #FAF4F4;
+    float: left;
+    border-radius: 50% 0;
+    font-weight: bold;
+    vertical-align: super;
+}
+
+#formatpervbuk2:first-letter{
+    font-size: 1.5em;
+    padding: 2px 10px;
+    margin-right: 5px; 
+    background: #FAF4F4;
+    border: 6px double;
+    color: #EE9966;
+    float: left;
+    font-weight: bold;
+}
+
+#kovichki{
+    quotes: '&laquo' '&raquo';
+}
+
+#semestvoshriftov{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#stealnachert{
+    font-style: italic;
+}
+
+#nachertshrifta{
+    font-variant: small-caps;
+}
+
+#nasshrift{
+    font-weight: bold;
+}
+
+#razmerShrifta{
+    font-size: 20px;
+}
+
+#colotShrift{
+    color: crimson;
+}
+  
+  

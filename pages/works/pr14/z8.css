@@ -1,0 +1,30 @@
+.kub{
+    background-color: rgb(174, 0, 255);
+    stroke: black;
+    height: 50px;
+    position: absolute;
+    width: 50px;
+}
+
+@keyframes kub{
+    0%{
+        left: 0;
+        
+    }
+    100% {
+        left: 300px;
+    }
+}
+.stage {
+    background: #eaeaed;
+    border-radius: 6px;
+    height: 150px;
+    position: relative;
+    min-width: 438px;
+}
+.stage:hover .kub {
+    animation-name: kub;
+    animation-duration: 2s;
+    animation-timing-function: ease;
+    animation-delay: .5s;
+}

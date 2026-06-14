@@ -1,0 +1,130 @@
+body{
+     background-image: url(../img/kosmas.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.prew{
+    width: 200px;
+    height: 100px;
+}
+
+.new1{
+   background: url("../img/cot.png"); 
+   background-size: cover;
+}
+
+body{
+    background-color: rgb(236, 218, 255);
+}
+
+*{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    font-size: 24px;
+}
+
+h2{
+    font-size: 20px;
+}
+
+h3{
+    font-size: 18px;
+}
+
+ul li{
+    display: inline-block;
+}
+
+ul{
+    background: rgb(185, 137, 218);
+}
+li{
+    padding: 10px;
+    line-height: 30px;
+    margin-left: 160px;
+    
+    a{
+        font-size: 20px;
+        background: rgb(228, 183, 116);
+        padding: 10px;
+        padding-left: 40px;
+        padding-right: 40px;
+        border-radius: 20px;
+    }
+    
+}
+
+.content{
+    display: flex;
+}
+
+main{
+    width: 70%;
+}
+aside{
+    width: 30%;
+}
+
+.cl{
+    display: flex;
+    gap: 40px;
+    margin-left: auto; 
+    margin-right: auto; 
+    
+}
+
+article{
+    font-size: 25px;
+}
+
+
+.main-nav{
+    text-align: center;
+}
+
+.li{
+    display: inline-block;
+    padding:10px;
+    color: white;
+    list-style: none;
+    text-align: center;
+    font-size: 25px;
+    margin-left: 0;
+
+    a{
+        background: none;
+    }
+}
+
+
+
+.list{
+    list-style: none;
+    background: black;
+    text-align: center;
+    margin: 0%;
+}
+
+.hero{
+    background-color: rgb(168, 17, 17);
+    
+    height: 70px;
+    text-align: center;
+    align-items: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    line-height: 40px;
+    color: rgb(228, 183, 116);
+    p{
+        color: rgb(228, 183, 116);
+    }
+}
+
+
+
+

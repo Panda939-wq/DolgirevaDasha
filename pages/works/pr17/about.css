@@ -1,0 +1,436 @@
+body{
+    background: #faf8f8;
+}
+
+.sec{
+    box-shadow: 10px rgb(197, 190, 212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+.sec2{
+    box-shadow: 10px rgb(197, 190, 212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.sec3{
+    box-shadow: 10px rgb(197, 190, 212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.art{
+    display: inline-block;
+    margin-top: 80px;
+    background: rgb(255, 255, 255);
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    text-align: center;
+    width: 90%;
+
+    div{
+        vertical-align: middle;
+    }
+
+
+}
+
+.art3{
+    display: inline-block;
+    margin-top: 50px;
+    
+    background: rgb(255, 255, 255);
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    text-align: center;
+    width: 90%;
+
+    *{
+        margin: 0%;
+        padding: 0%;
+    }
+}
+
+.art4{
+    display: inline-block;
+    
+    
+    background: rgb(255, 255, 255);
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    clip-path: inset(0px -5px -5px -5px);
+    text-align: center;
+    width: 90%;
+
+    *{
+        margin: 0%;
+        padding: 0%;
+    }
+}
+
+.art5{
+    display: inline-block;
+    margin-top: 50px;
+
+    background: rgb(255, 255, 255);
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    text-align: center;
+    width: 90%;
+
+    *{
+        margin: 0%;
+        padding: 0%;
+    }
+}
+
+.art1_2{
+    display: inline-block;
+    margin-top: 50px;
+    margin-bottom: 80px;
+    background: #1a1a1a;
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    text-align: center;
+    width: 90%;
+
+    div{
+        vertical-align: middle;
+    }
+
+
+}
+
+.shapka1{
+    display: inline-block;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 18px;
+    justify-content: space-between;
+    
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+
+    border-radius: 10px;
+
+    margin-bottom: 5px;
+
+    
+    
+}
+
+.shapka1:hover{
+    background: #ffd166;
+}
+
+.shapka12{
+    display: inline-block;
+
+    font-size: 15px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+
+    
+    
+}
+
+.shapka13{
+    display: inline-block;
+ 
+    font-size: 45px;
+    justify-content: space-between;
+    
+    font-family: Playfair Display;
+    color: rgb(36, 35, 35);
+    
+    margin-left: 10px;
+    margin-right: 10px;
+    
+
+
+}
+
+.zag{
+    font-family: Playfair Display ;
+    font-size: 60px;
+   
+}
+
+.zag2{
+    font-family: Playfair Display ;
+    font-size: 40px;
+    color: white;
+   
+}
+
+.txt{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 18px;
+    text-align: justify;
+    margin-left: 60px;
+    margin-right: 60px;
+    line-height: 30px;
+    text-indent: 40px;
+    
+}
+
+
+
+.card-cont{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+
+    margin: 60px;
+    margin-left: 120px;
+    margin-right: 120px;
+    
+}
+.card{
+    flex: 1 1 250px;
+    height: 600px;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    transition: 1s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+
+
+.txtcard{
+    margin-top: 500px;
+    height: 100%;
+
+    background-color: white;
+    opacity: 0.8;
+    
+
+    
+
+
+    p{
+        font-size: 30px;
+        font-family: Playfair Display ;
+        margin: 10px;
+    }
+
+
+}
+
+
+
+
+
+.gistogramma{
+    display: flex;
+    align-items: flex-end;
+    height: 500px;
+    gap: 50px;
+    margin-left: 60px;
+    margin-right: 60px;
+    margin-top: 80px;
+    justify-content: center;
+    margin-bottom: 60px;
+    
+}
+
+.bar{
+    width: 190px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    height: 0;
+    background: #00a896;
+    position: relative;
+    animation: grow 1.5s ease forwards;
+    animation-delay: calc(var(--order, 0) * 0.1s);
+   
+    span{
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        font-weight: bold;
+        font-size: 20px;
+        white-space: nowrap;
+    }
+}
+
+.bar:hover{
+    background-color: #ffd166;
+}
+
+
+@keyframes grow{
+    to{
+        height: var(--height, 0);
+    }
+}
+
+.bar span{
+    position: absolute;
+    top: -25px;
+    width: 100%;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Шапка */
+.header {
+                        
+    background: #ffffff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+/* Кнопка бургер */
+.burger {
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    display: none;
+}
+
+/* Меню */
+.menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+/* Скрытый чекбокс */
+#menu-check {
+    display: none;
+}
+
+/* Мобильная версия */
+@media (max-width: 767px) {
+    .burger {
+        display: block;
+    }
+
+    .menu {
+        position: fixed;
+        top: 60px;
+        left: -100%;
+        width: 100%;
+        background: #ffffff;
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 0;
+        gap: 20px;
+        transition: 0.3s;
+    }
+
+    /* При открытом чекбоксе показываем меню */
+    #menu-check:checked ~ .menu {
+        left: 0;
+    }
+
+    .header {
+    
+    background: #ffffff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    margin-right: 40px;
+
+}
+.menu2{
+    display: none;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.cards-grid{
+    
+    grid-template-columns: repeat(1, 1fr);
+   
+}
+
+@media (min-width: 768px) and (max-width: 1399px)
+{
+.cards-grid{
+    
+    grid-template-columns: repeat(2, 1fr);
+
+}
+.menu{
+    display: none;
+}
+}
+
+@media (min-width: 1400px)
+{
+.cards-grid{
+    
+    grid-template-columns: repeat(3, 1fr);
+}
+.menu{
+    display: none;
+}
+}

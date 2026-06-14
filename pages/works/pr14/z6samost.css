@@ -1,0 +1,11 @@
+button{
+    padding: 1rem 2rem;
+    color:#fff;
+    border:none;
+    background: #00a7cf;
+}
+
+button:hover{
+    transition: 1s;
+    background: #006680;
+}

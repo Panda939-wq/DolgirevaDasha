@@ -1,0 +1,78 @@
+@font-face{
+    font-family: Condensed;
+    src: url("../../../fonts/Roboto/Roboto-Regular.ttf");
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+section{
+    display: flex;
+    font-family: Condensed;
+    color: #5B5B5B;
+}
+.image_6{
+    background-image: url('img10/image\ 6.png');
+    margin-top: 230px;
+    margin-left: 130px;
+    width: 331.67px;
+    height: 474.79px;
+}
+article h2{
+    font-weight: bold;
+    font-size: 48px;
+    color: #5B5B5B;
+    font-family: Condensed;
+}
+div {
+    display: flex;
+}
+.all{
+    margin-top: 110px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 1000px;
+    flex-direction: column;
+}
+.cards{
+    margin-top: 55px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin-bottom: 40px;
+    gap: 40px;
+    margin-left: 270px;
+}
+.card{
+    display: flex;           
+    width: 210px; 
+    align-items: left;
+    flex-direction: column;
+    gap: 5px;
+}
+
+img{
+    width: 72px;
+    height: 72px;
+}
+span{
+    margin-left: 210px;
+    margin-top: 110px;
+    color: #5B5B5B;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: Condensed;
+}
+button {
+    margin-top: 20px;
+    padding:15px 5px 15px 5px;
+    background: #db4780;
+    color: white;
+    margin-left: 310px;
+    width: 230px;
+    border-radius: 3px;
+    stroke: none;
+    border: none;
+    text-transform: uppercase;;
+    font-family: Condensed;
+}

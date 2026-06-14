@@ -1,0 +1,471 @@
+body{
+    background-color: #efeaf1;
+
+    justify-content: center;
+    align-items: center;
+
+
+    
+}
+
+
+a{
+    font-size: 18px;
+
+}
+
+.imglogo{
+    text-align: center;
+    margin-top: 100px;
+}
+
+.sec0{
+    box-shadow: 10px rgb(197, 190, 212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec{
+    box-shadow: 10px rgb(197, 190, 212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec2{
+    box-shadow: 10px rgb(197, 190, 212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec3{
+    box-shadow: 10px rgb(197, 190, 212);
+    display: flex;
+    flex-wrap: wrap;
+    
+    margin: 0;
+    margin-top: 70px;
+    justify-content: center;
+}
+
+.art{
+    display: inline-block;
+    margin-top: 80px;
+
+    background: white;
+
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    align-items: center;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+}
+
+.art2{
+    display: inline-block;
+    margin-top: 80px;
+
+    background-image: url('../../../img/15/Photo.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    align-items: center;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+}
+
+.art22{
+    display: inline-block;
+    margin-top: 80px;
+
+    background-image: url('../../../img/15/Photo4.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    align-items: center;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+
+    p{
+
+    }
+}
+
+.art3{
+    display: inline-block;
+    margin-top: 80px;
+
+
+
+
+    box-shadow:  0 0  60px rgb(175, 174, 179);
+    align-items: center;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+
+    p{
+
+    }
+}
+
+.art3{
+    display: inline-block;
+    margin-top: 80px;
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    justify-content: center;
+    width: 75%;
+    background: white;
+}
+
+.art4{
+    display: flex;
+    margin-top: 50px;
+    margin-right: 50px;
+    justify-content: center;
+    width: 100%;
+    place-items: center;
+    margin-bottom: 30px;
+
+}
+
+
+.art5{
+    width: 34.3%;
+    height: 600;
+    margin: 15px;
+    padding: 10px;
+    background: white;
+    margin-left: 110px;
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+
+
+}
+
+.art10{
+    display: inline-block;
+    margin-top: 80px;
+
+    background: #2f2f2f;
+
+    box-shadow:  0 0  5px rgb(175, 174, 179);
+    align-items: center;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+}
+
+.art11{
+    background-image: url('../../../img/15/Photo5.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+ 
+
+}
+
+.shapka{
+    display: inline-block;
+    margin: 25px;
+    padding-left: 50px;
+    margin-right: 250px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+.shapka1{
+    display: inline-block;
+    margin-left: 40px;
+    font-size: 15px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+    
+}
+
+.shapka2{
+    display: inline-block;
+    margin-left: 40px;
+    font-size: 15px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+    border: 1px solid rgb(114, 108, 108);
+
+    .shapka3{
+        display: inline-block;
+        margin-left: 30px;
+    }
+    .shapka1 {
+        padding-right: 30px;
+        padding-left: 0px;
+        margin-left: 10px;
+
+
+
+    }
+    
+}
+
+.shapka4{
+    display: inline-block;
+
+    padding-left: 70px;
+    margin-right: 250px;
+    margin-top: 50px;
+}
+
+.shapka5{
+    display: block;
+ 
+    padding-left: 70px;
+    margin-right: 250px;
+    margin-top: 10px;
+    font-size: 40px;
+    color: rgb(170, 11, 43);
+}
+
+
+.shapka6{
+    display: block;
+ 
+    padding-left: 70px;
+    margin-right: 850px;
+    margin-top: 20px;
+    font-size: 25px;
+    color: rgb(41, 37, 38);
+
+}
+
+.shapka7{
+    display: inline-block;
+    margin-left: 40px;
+    font-size: 15px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+    border: 1px solid rgb(114, 108, 108);
+    margin-bottom: 50px;
+ 
+    .shapka1 {
+        padding-right: 30px;
+        padding-left: 30px;
+        margin-left: 10px;
+
+
+
+    }
+
+    
+}
+
+.shapka8{
+    display: inline-block;
+    margin: 25px;
+    p{
+        display: flex;
+        font-size: 25px;
+    }
+
+}
+
+.shapka9{
+    display: block;
+ 
+    padding-left: 760px;
+    margin-top: 10px;
+    font-size: 40px;
+    color: rgb(38, 100, 95);
+}
+
+.shapka10{
+    display: block;
+ 
+    padding-left: 700px;
+    margin-right: 60px;
+    margin-top: 20px;
+    font-size: 25px;
+    color: rgb(41, 37, 38);
+    font-weight: 1500;
+
+
+}
+
+.shapka11{
+    display: inline-block;
+
+    margin-left: 700px;
+    p{
+        display: flex;
+        font-size: 25px;
+    }
+
+}
+
+.shapka12{
+    display: block;
+ 
+    padding-left: 700px;
+    margin-top: 10px;
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+}
+
+.shapka13{
+    display: inline-block;
+    margin-left: 270px;
+    font-size: 15px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+    border: 1px solid rgb(114, 108, 108);
+    margin-bottom: 50px;
+    
+ 
+    .shapka1 {
+        padding-right: 30px;
+        padding-left: 25px;
+        margin-left: 10px;
+
+
+
+    }
+
+    
+}
+
+.shapka14{
+    display: inline-block;
+
+    margin-left: 700px;
+    p{
+        display: flex;
+        font-size: 15px;
+    }
+
+}
+
+.shapka15{
+    display: inline-block;
+    margin: 25px;
+ 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    gap: 40px;
+
+}
+
+.shapka16{
+    display: inline-block;
+    margin: 15px;
+
+
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+
+    .au{
+        margin-left: 40px;
+        margin-bottom: 10px;
+
+    }
+
+    .author{
+        margin-left: 20px;
+        margin-top: 20px;
+
+    }
+}
+
+.shapka16_2{
+    display: inline-block;
+    margin: 15px;
+
+
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+
+
+    .au{
+        margin-left: 40px;
+        margin-top: 15px;
+
+    }
+
+    .author{
+        margin-left: 20px;
+        margin-top: 20px;
+
+    }
+}
+
+.shapka17{
+    display: flex;
+    gap: 30px;
+    margin-left: 30px;
+
+
+
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+
+
+    .author{
+        margin-left: 20px;
+        margin-top: 20px;
+
+    }
+}
+
+.shapka18{
+    display: inline-block;
+    margin-left: 40px;
+    font-size: 15px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+    
+}
+
+.shapka19{
+    display: inline-block;
+    margin-left: 190px;
+    margin-top: 130px;
+    font-size: 15px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+    border: 1px solid rgb(114, 108, 108);
+
+    
+ 
+    .shapka1 {
+        padding-right: 30px;
+        padding-left: 25px;
+        margin-left: 10px;
+
+
+
+    }
+
+    
+}
+
+.au{
+    margin: 0;
+    padding: 0;
+    font-family: "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 20px;
+}
